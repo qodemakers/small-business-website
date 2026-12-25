@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maple Street Bakery — Demo Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <strong>Maple Street Bakery</strong>
+    <button id="menuBtn" aria-label="Open menu">☰</button>
+    <ul id="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu-items">Menu</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <h1>Fresh bread, baked every morning</h1>
+    <p>A responsive demo website built with HTML, CSS and JavaScript.</p>
+    <a class="button" href="#menu-items">See today's menu</a>
+  </section>
+  <section id="about">
+    <h2>About</h2>
+    <p>Maple Street Bakery is a fictional business created for this demo project by Taniya Saini.</p>
+  </section>
+  <section id="menu-items">
+    <h2>Menu</h2>
+    <div class="grid">
+      <article><h3>Sourdough Loaf</h3><p>$8.00</p></article>
+      <article><h3>Butter Croissant</h3><p>$4.50</p></article>
+      <article><h3>Blueberry Muffin</h3><p>$3.75</p></article>
+    </div>
+  </section>
+  <section id="contact">
+    <h2>Contact</h2>
+    <form id="contactForm">
+      <label>Name <input required name="name"></label>
+      <label>Email <input required type="email" name="email"></label>
+      <label>Message <textarea required name="message"></textarea></label>
+      <button type="submit">Send</button>
+      <p id="formMsg" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer><p>Demo project — fictional business, sample content.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
